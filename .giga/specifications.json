@@ -1,0 +1,22 @@
+[
+  {
+    "fileName": "main-overview.mdc",
+    "description": "Complete system overview documenting the housing marketplace aggregator architecture, key components, and integration points"
+  },
+  {
+    "fileName": "data-models.mdc",
+    "description": "Detailed documentation of housing-related data models including property types, source types, and their relationships as defined in types.ts"
+  },
+  {
+    "fileName": "search-algorithm.mdc",
+    "description": "Technical documentation of the specialized housing search and filtering algorithms, including radius-based filtering and multi-source aggregation logic"
+  },
+  {
+    "fileName": "listing-validation.mdc",
+    "description": "Documentation of business rules for listing validation, including age verification, source verification, and price handling mechanisms"
+  },
+  {
+    "fileName": "platform-integration.mdc",
+    "description": "Detailed documentation of external platform integration patterns, URL templating, and cross-platform search parameter handling"
+  }
+]

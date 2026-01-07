@@ -1,0 +1,16 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "npm start"
+healthcheckPath = "/"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+[envs]
+# These will be set in Railway dashboard
+SUPABASE_URL = { required = true }
+SUPABASE_SERVICE_ROLE_KEY = { required = true, sensitive = true }
+CRAWL_INTERVAL = { default = "0 */6 * * *" }

@@ -1,0 +1,32 @@
+{
+  "name": "nebraska-housing-crawler",
+  "version": "1.0.0",
+  "description": "Web crawler for Nebraska Housing Navigation Platform",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "crawl": "tsx src/index.ts --run-once",
+    "lint": "eslint src/**/*.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.0",
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.49.0",
+    "robots-parser": "^3.0.1",
+    "crypto-js": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/crypto-js": "^4.2.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
